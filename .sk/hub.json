@@ -1,0 +1,146 @@
+{
+  "titulo": "laboratorio-projetos",
+  "arquivo": "hub.html",
+  "itens": [
+    {
+      "path": "ferramentas/arrumador.html",
+      "nome": "Arrumador de Backups",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "💾"
+    },
+    {
+      "path": "ferramentas/colador.html",
+      "nome": "Colador de Links",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "🗂️"
+    },
+    {
+      "path": "ferramentas/dissecador.html",
+      "nome": "🔬 Dissecador de Código",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "💻"
+    },
+    {
+      "path": "ferramentas/dividir-juntar.html",
+      "nome": "✂️ Dividir e Juntar",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "💾"
+    },
+    {
+      "path": "ferramentas/faxina.html",
+      "nome": "🧹 Faxina de Repetidos",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "📝"
+    },
+    {
+      "path": "ferramentas/iara-suite.html",
+      "nome": "Iara Suite — Code Editor · APK Builder · Site Extractor",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "💻"
+    },
+    {
+      "path": "ferramentas/juntador.html",
+      "nome": "Juntador de Arquivos",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "📄"
+    },
+    {
+      "path": "ferramentas/laboratorio2/index.html",
+      "nome": "🔬 Laboratório 2",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "💡"
+    },
+    {
+      "path": "ferramentas/mapeador.html",
+      "nome": "🗺 Mapeador de Projeto",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "🔑"
+    },
+    {
+      "path": "ferramentas/meu-projeto.html",
+      "nome": "🚀 Meu Projeto",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "🛠️"
+    },
+    {
+      "path": "ferramentas/montador.html",
+      "nome": "Montador Universal",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "💻"
+    },
+    {
+      "path": "ferramentas/numerador.html",
+      "nome": "Numerador de Códigos",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "💻"
+    },
+    {
+      "path": "ferramentas/picotador.html",
+      "nome": "Picotador de Memória e Backup",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "💾"
+    },
+    {
+      "path": "ferramentas/preparador.html",
+      "nome": "Preparador Universal",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "📚"
+    },
+    {
+      "path": "ferramentas/projeto-lab.html",
+      "nome": "Projeto Lab",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "🎓"
+    },
+    {
+      "path": "ferramentas/replicador.html",
+      "nome": "Replicador de Projeto",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "🎨"
+    },
+    {
+      "path": "index.html",
+      "nome": "Laboratório",
+      "desc": "",
+      "on": true,
+      "icone": "icons/icon.svg",
+      "emoji": "📑"
+    }
+  ],
+  "sub": "",
+  "logo": "",
+  "tema": "dourado",
+  "links": []
+}
